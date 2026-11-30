@@ -138,7 +138,6 @@ Create a `.env` file with the required environment variables. Below is a consoli
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
 | `DATABASE_FILE_NAME`          | Name of the database file (default: data.db)                                                                                           |
 | `ADMIN_USER_EMAILS`           | Comma-separated email addresses that get admin on login                                                                                |
-| `DRIZZLE_GATEWAY_MASTERPASS`  | Master password for Drizzle Gateway                                                                                                    |
 | `MAX_SESSION_AGE_HOURS`       | Auto-close sessions older than this (default: 24)                                                                                      |
 | `MAX_SESSION_IDLE_TIME_HOURS` | Timeout for "idle" session (default: 6)                                                                                                |
 | `UNTAPPD_DEV_CALLBACK_URL`    | Where the production callback relays Untappd logins started from a dev server (default: `http://localhost:5173/auth/untappd/callback`) |
