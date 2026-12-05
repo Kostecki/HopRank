@@ -1,7 +1,7 @@
 {
 	"name": "hop-rank",
 	"private": true,
-	"packageManager": "pnpm@12.25.1",
+	"packageManager": "pnpm@12.26.0",
 	"type": "module",
 	"scripts": {
 		"build": "react-router build",
@@ -24,7 +24,7 @@
 		"@mjackson/headers": "0.11.1",
 		"@react-router/node": "8.5.3",
 		"@react-router/serve": "8.5.3",
-		"@tabler/icons-react": "3.54.0",
+		"@tabler/icons-react": "3.55.0",
 		"animate.css": "4.1.1",
 		"better-sqlite3": "13.2.0",
 		"cheerio": "1.2.0",
