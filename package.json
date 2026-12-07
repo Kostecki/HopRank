@@ -50,7 +50,7 @@
 		"zod": "4.6.7"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.9",
+		"@biomejs/biome": "2.6.10",
 		"@react-router/dev": "8.5.3",
 		"@types/better-sqlite3": "9.6.0",
 		"@types/mjml": "5.4.2",
