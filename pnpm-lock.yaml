@@ -264,14 +264,14 @@ importers:
         specifier: 8.5.4
         version: 8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       remix-auth:
-        specifier: 4.2.0
-        version: 4.2.0
+        specifier: 5.2.0
+        version: 5.2.0
       remix-auth-oauth2:
         specifier: 3.4.1
-        version: 3.4.1(remix-auth@4.2.0)
+        version: 3.4.1(remix-auth@5.2.0)
       remix-auth-totp:
         specifier: 4.0.1
-        version: 4.0.1(remix-auth@4.2.0)
+        version: 4.0.1(remix-auth@5.2.0)
       socket.io:
         specifier: 4.8.4
         version: 4.8.4
@@ -1096,8 +1096,20 @@ packages:
     peerDependencies:
       react-router: 8.5.4
 
+  '@remix-run/headers@1.1.2':
+    resolution: {integrity: sha512-ZBRBUQ0n7aXW+wP0ZQQwxUPBCRnrtYsNXWXC4kmrSnVfFYOZ9mjODR8ZR7vaMmtcUf1ub6inZhMUlh3Xbz/pLA==}
+
+  '@remix-run/html-template@1.0.0':
+    resolution: {integrity: sha512-XX2VgVMf4d8Mk3bvcDkHqHQEfXLjny8SE5QApXaTbc7F2BpuQbtTVji2d8Aqlo7U4V5ZGOPZqdbGhwjI2Iknqw==}
+
+  '@remix-run/mime@1.0.1':
+    resolution: {integrity: sha512-TbE0l+/zBdh1hgwO02M+nF2NfwyQYH6nVNeqW0z8QAnPhbpvqCkEtpMqUtdLWgAE2nKrwgOsNLiptEU0W6fNFg==}
+
   '@remix-run/node-fetch-server@0.14.1':
     resolution: {integrity: sha512-pKenF5ysIN5lDCnCyvoUxDhKP0tfnGagvGbZh01xxHG6DJXSIXWVC9NpLSDGjxcxd1CKdCOKuZFleXBF3pChIg==}
+
+  '@remix-run/response@1.0.4':
+    resolution: {integrity: sha512-0m/600Sper0m7iuVamL/uoIWA8av4J56Ynb77h2PlieNbX+8hoN+H+A4qKiVVo3COvBcTEkfJc41BTkhutoMhw==}
 
   '@remix-run/route-pattern@0.22.1':
     resolution: {integrity: sha512-czdGJWh09Lapvcqt7Vb09KlrU2PhRJ8xQaI+AItTuD9aDJ5MAgxnS38lnys6Ll+6RJEqPiaUqTwIQhVLwFvv+w==}
@@ -1205,6 +1217,54 @@ packages:
 
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
+
+  '@sdxc/crypto@2026.12.8':
+    resolution: {integrity: sha512-xnHtaT8UPSRVWR7EYp2DIgNoq6Ublsrfx1PM1+TEMd2lC7A8qx0qk/L4ixpXeHuzmd62wyf/SeHGPMPvt5ndGw==}
+    hasBin: true
+    peerDependencies:
+      '@remix-run/data-schema': ^1.0.2
+      '@sdxc/cli': 2026.12.8
+    peerDependenciesMeta:
+      '@remix-run/data-schema':
+        optional: true
+      '@sdxc/cli':
+        optional: true
+
+  '@sdxc/duration@2026.10.13':
+    resolution: {integrity: sha512-6lUx80cyCDtUKWyLMciJYDldgxUcBDreHwQ2yqgpNPNnZ5wzda8r5AhRJAHySQCEjARqtG/6q/9YAVjtrAO6+A==}
+
+  '@sdxc/iife@2026.10.23':
+    resolution: {integrity: sha512-dwV2/mHYgSnFf7yDWXpyfYnskLI8IofVYc3xTglQzzxcbOytYBiajTwN1QTUnF4ROGdrZS4Ke8pZJsGFgoxSfg==}
+
+  '@sdxc/jwt@2026.12.9':
+    resolution: {integrity: sha512-r9cjv/3XIZaGHpkAv0Vhod8Gcz5PPLgfFeqT0yjzQJr11a4VXSGdpJGtgLixZTNv65FJgLexdmeFzrRl0GJlQQ==}
+    hasBin: true
+    peerDependencies:
+      '@remix-run/data-schema': ^1.0.2
+      '@sdxc/cli': 2026.12.8
+    peerDependenciesMeta:
+      '@remix-run/data-schema':
+        optional: true
+      '@sdxc/cli':
+        optional: true
+
+  '@sdxc/result@2026.10.13':
+    resolution: {integrity: sha512-aX/mBXFIYiSCeFedO5aymHRRg4ivP21+qUs6eXH4JH0QjiOwTowl2Mi6NgN+nhbCd+0i6xO0qN45+7Hq69JfTA==}
+
+  '@sdxc/types@2026.10.13':
+    resolution: {integrity: sha512-sYYHJLV1KItcqGPXi0qqilAz5vnLHgcBYwzDd6fqcCPss+sWr6CDNdps7z+Urtk/fRYMskIKpbzXCsGIMQhCAA==}
+
+  '@sdxc/uuid@2026.12.9':
+    resolution: {integrity: sha512-QxYWNaIBSgm3dTkaQYepjCMWeOo3Cpca4SEOipMOOk89wSlGkQ/pdrcjd8ZmInQcYxuJCyZyA9m16leYjg8low==}
+    hasBin: true
+    peerDependencies:
+      '@remix-run/data-schema': ^1.0.2
+      '@sdxc/cli': 2026.12.8
+    peerDependenciesMeta:
+      '@remix-run/data-schema':
+        optional: true
+      '@sdxc/cli':
+        optional: true
 
   '@socket.io/component-emitter@3.1.2':
     resolution: {integrity: sha512-9BCxFwvbGg/RsZK9tjXd8s4UcwR0MWeFQ1XEKIQVVvAGJyINdrqKMcTRyLoK8Rse1GjzLV9cwjWV1olXRWEXVA==}
@@ -2928,8 +2988,8 @@ packages:
     peerDependencies:
       remix-auth: ^4.1.0 || ^5.0.0
 
-  remix-auth@4.2.0:
-    resolution: {integrity: sha512-3LSfWEvSgG2CgbG/p4ge5hbV8tTXWNnnYIGbTr9oSSiHz9dD7wh6S0MEyo3pwh7MlKezB2WIlevGeyqUZykk7g==}
+  remix-auth@5.2.0:
+    resolution: {integrity: sha512-sJesVdb0Eouvx3tuwBkm8V4dg6Usu0eBtEbhWj4xWk4Nscv/BFkqajePdaufQGxfpCOeIbJxm/y3MN4+Hlbc8w==}
     engines: {node: '>=20.0.0'}
 
   require-directory@2.1.1:
@@ -3895,7 +3955,19 @@ snapshots:
       - supports-color
       - typescript
 
+  '@remix-run/headers@1.1.2': {}
+
+  '@remix-run/html-template@1.0.0': {}
+
+  '@remix-run/mime@1.0.1': {}
+
   '@remix-run/node-fetch-server@0.14.1': {}
+
+  '@remix-run/response@1.0.4':
+    dependencies:
+      '@remix-run/headers': 1.1.2
+      '@remix-run/html-template': 1.0.0
+      '@remix-run/mime': 1.0.1
 
   '@remix-run/route-pattern@0.22.1': {}
 
@@ -3950,6 +4022,34 @@ snapshots:
     optional: true
 
   '@rolldown/pluginutils@1.0.1': {}
+
+  '@sdxc/crypto@2026.12.8':
+    dependencies:
+      '@sdxc/iife': 2026.10.23
+      '@sdxc/result': 2026.10.13
+
+  '@sdxc/duration@2026.10.13':
+    dependencies:
+      '@sdxc/result': 2026.10.13
+
+  '@sdxc/iife@2026.10.23': {}
+
+  '@sdxc/jwt@2026.12.9':
+    dependencies:
+      '@sdxc/duration': 2026.10.13
+      '@sdxc/result': 2026.10.13
+      '@sdxc/uuid': 2026.12.9
+      jose: 6.2.19
+
+  '@sdxc/result@2026.10.13':
+    dependencies:
+      '@sdxc/types': 2026.10.13
+
+  '@sdxc/types@2026.10.13': {}
+
+  '@sdxc/uuid@2026.12.9':
+    dependencies:
+      '@sdxc/result': 2026.10.13
 
   '@socket.io/component-emitter@3.1.2': {}
 
@@ -5870,22 +5970,33 @@ snapshots:
 
   readdirp@5.0.0: {}
 
-  remix-auth-oauth2@3.4.1(remix-auth@4.2.0):
+  remix-auth-oauth2@3.4.1(remix-auth@5.2.0):
     dependencies:
       '@edgefirst-dev/data': 0.0.4
       '@mjackson/headers': 0.10.0
       arctic: 3.7.0
-      remix-auth: 4.2.0
+      remix-auth: 5.2.0
 
-  remix-auth-totp@4.0.1(remix-auth@4.2.0):
+  remix-auth-totp@4.0.1(remix-auth@5.2.0):
     dependencies:
       '@epic-web/totp': 4.0.1
       '@mjackson/headers': 0.11.1
       base32-encode: 2.0.0
       jose: 6.2.19
-      remix-auth: 4.2.0
+      remix-auth: 5.2.0
 
-  remix-auth@4.2.0: {}
+  remix-auth@5.2.0:
+    dependencies:
+      '@remix-run/headers': 1.1.2
+      '@remix-run/response': 1.0.4
+      '@sdxc/crypto': 2026.12.8
+      '@sdxc/iife': 2026.10.23
+      '@sdxc/jwt': 2026.12.9
+      jose: 6.2.19
+      type-fest: 5.10.0
+    transitivePeerDependencies:
+      - '@remix-run/data-schema'
+      - '@sdxc/cli'
 
   require-directory@2.1.1: {}
 
