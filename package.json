@@ -24,7 +24,7 @@
 		"@mjackson/headers": "0.11.1",
 		"@react-router/node": "8.5.4",
 		"@react-router/serve": "8.5.4",
-		"@tabler/icons-react": "3.57.0",
+		"@tabler/icons-react": "3.58.0",
 		"animate.css": "4.1.1",
 		"better-sqlite3": "13.2.0",
 		"cheerio": "1.2.0",
@@ -50,7 +50,7 @@
 		"zod": "4.6.7"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
+		"@biomejs/biome": "2.6.11",
 		"@react-router/dev": "8.5.4",
 		"@types/better-sqlite3": "9.6.0",
 		"@types/mjml": "5.4.2",
