@@ -1,4 +1,4 @@
-import { OAuth2Strategy } from "remix-auth-oauth2";
+import { Strategy } from "remix-auth/strategy";
 
 import type {
 	UntappdStrategyOptions,
@@ -28,9 +28,12 @@ const PROFILE_ENDPOINT = "https://api.untappd.com/v4/user/info?compact=true";
 const DEV_RELAY_STATE_PREFIX = "dev:";
 const DEV_CALLBACK_URL = env.UNTAPPD_DEV_CALLBACK_URL;
 
-export class UntappdStrategy<User> extends OAuth2Strategy<User> {
-	name = "untappd";
-
+// Untappd's OAuth deviates from the spec at every step, so this implements the
+// whole flow itself instead of extending remix-auth's OAuth2Strategy.
+export class UntappdStrategy<User> extends Strategy<
+	User,
+	UntappdStrategyVerifyParams
+> {
 	private clientID: string;
 	private clientSecret: string;
 	private callbackURL: string;
@@ -40,17 +43,7 @@ export class UntappdStrategy<User> extends OAuth2Strategy<User> {
 		options: UntappdStrategyOptions,
 		verify: (params: UntappdStrategyVerifyParams) => Promise<User>,
 	) {
-		super(
-			{
-				authorizationEndpoint: AUTH_ENDPOINT,
-				tokenEndpoint: TOKEN_ENDPOINT,
-				clientId: options.clientID,
-				clientSecret: options.clientSecret,
-				redirectURI: options.callbackURL,
-			},
-			// biome-ignore lint/suspicious/noExplicitAny: Untappd 🤷‍♂️
-			verify as any,
-		);
+		super(verify);
 
 		this.clientID = options.clientID;
 		this.clientSecret = options.clientSecret;
@@ -116,14 +109,13 @@ export class UntappdStrategy<User> extends OAuth2Strategy<User> {
 
 		const profile = await this.userProfile(accessToken);
 
-		const user = await this.verify({
+		const user = await this.callback({
 			accessToken,
 			refreshToken,
 			extraParams,
 			profile,
 			request,
-			// biome-ignore lint/suspicious/noExplicitAny: Untappd 🤷‍♂️
-		} as any);
+		});
 
 		return user;
 	}
