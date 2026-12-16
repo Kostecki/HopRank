@@ -116,7 +116,7 @@ Create a `.env` file with the required environment variables. Below is a consoli
 
 | Variable                | Purpose                                                                                 |
 | ----------------------- | --------------------------------------------------------------------------------------- |
-| `APP_URL`               | Base URL of the app (used to build magic links and OAuth callback URLs)                                 |
+| `APP_URL`               | Base URL of the app (used to build magic links and OAuth callback URLs)                 |
 | `SESSION_SECRET`        | Secret for signing session cookies                                                      |
 | `UNTAPPD_CLIENT_ID`     | Untappd OAuth client ID                                                                 |
 | `UNTAPPD_CLIENT_SECRET` | Untappd OAuth client secret                                                             |
