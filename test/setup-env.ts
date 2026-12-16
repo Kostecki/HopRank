@@ -2,7 +2,8 @@
 // a `*.server.ts` module doesn't fail the env check.
 process.env.SESSION_SECRET ??= "test-session-secret";
 process.env.APP_URL ??= "http://localhost:3000";
-process.env.TOTP_SECRET ??= "test-totp-secret";
+// Used as an encryption key, so it has to be 64 hex characters.
+process.env.TOTP_SECRET ??= "0123456789abcdef".repeat(4);
 process.env.UNTAPPD_CLIENT_ID ??= "test-untappd-client-id";
 process.env.UNTAPPD_CLIENT_SECRET ??= "test-untappd-client-secret";
 process.env.DATABASE_PATH ??= "./test/.tmp";

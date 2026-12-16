@@ -264,14 +264,11 @@ importers:
         specifier: 8.5.4
         version: 8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       remix-auth:
-        specifier: 4.2.0
-        version: 4.2.0
-      remix-auth-oauth2:
-        specifier: 3.4.1
-        version: 3.4.1(remix-auth@4.2.0)
+        specifier: 5.2.0
+        version: 5.2.0
       remix-auth-totp:
-        specifier: 4.0.1
-        version: 4.0.1(remix-auth@4.2.0)
+        specifier: 5.0.0
+        version: 5.0.0(remix-auth@5.2.0)
       socket.io:
         specifier: 4.8.4
         version: 4.8.4
@@ -472,10 +469,6 @@ packages:
 
   '@drizzle-team/brocli@0.10.2':
     resolution: {integrity: sha512-z33Il7l5dKjUgGULTqBsQBQwckHh5AbIuxhdsIxDDiZAzBOrZO6q9ogcWC65kU382AfynTfgNumVcNIjuIua6w==}
-
-  '@edgefirst-dev/data@0.0.4':
-    resolution: {integrity: sha512-VLhlvEPDJ0Sd0pE6sAYTQkIqZCXVonaWlgRJIQQHzfjTXCadF77qqHj5NxaPSc4wCul0DJO/0MnejVqJAXUiRg==}
-    engines: {node: '>=20.0.0'}
 
   '@epic-web/totp@4.0.1':
     resolution: {integrity: sha512-n4LJ9lJ5GjIEzba72RPaATqtWLrxm8cP7yRKbQvf/D8NHFSMF77hwXKwssFnsB7o9gEQLE4cYQpzqjlmsNMEVg==}
@@ -1011,36 +1004,11 @@ packages:
     peerDependencies:
       react: ^19.2.0
 
-  '@mjackson/headers@0.10.0':
-    resolution: {integrity: sha512-U1Eu1gF979k7ZoIBsJyD+T5l9MjtPONsZfoXfktsQHPJD0s7SokBGx+tLKDLsOY+gzVYAWS0yRFDNY8cgbQzWQ==}
-
   '@mjackson/headers@0.11.1':
     resolution: {integrity: sha512-uXXhd4rtDdDwkqAuGef1nuafkCa1NlTmEc1Jzc0NL4YiA1yON1NFXuqJ3hOuKvNKQwkiDwdD+JJlKVyz4dunFA==}
 
   '@one-ini/wasm@0.2.1':
     resolution: {integrity: sha512-TUqERXGNTifZ9y2g3wPxQrw3HpHv/02DsW3D90T9x0hhonrL1ZqpSmNrU2XkoIq0fP1N6gZfVQzy2Fw1ZvGBNg==}
-
-  '@oslojs/asn1@1.0.0':
-    resolution: {integrity: sha512-zw/wn0sj0j0QKbIXfIlnEcTviaCzYOY3V5rAyjR6YtOByFtJiT574+8p9Wlach0lZH9fddD4yb9laEAIl4vXQA==}
-    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
-
-  '@oslojs/binary@1.0.0':
-    resolution: {integrity: sha512-9RCU6OwXU6p67H4NODbuxv2S3eenuQ4/WFLrsq+K/k682xrznH5EVWA7N4VFk9VYVcbFtKqur5YQQZc0ySGhsQ==}
-    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
-
-  '@oslojs/crypto@1.0.1':
-    resolution: {integrity: sha512-7n08G8nWjAr/Yu3vu9zzrd0L9XnrJfpMioQcvCMxBIiF5orECHe5/3J0jmXRVvgfqMm/+4oxlQ+Sq39COYLcNQ==}
-    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
-
-  '@oslojs/encoding@0.4.1':
-    resolution: {integrity: sha512-hkjo6MuIK/kQR5CrGNdAPZhS01ZCXuWDRJ187zh6qqF2+yMHZpD9fAYpX8q2bOO6Ryhl3XpCT6kUX76N8hhm4Q==}
-
-  '@oslojs/encoding@1.1.0':
-    resolution: {integrity: sha512-70wQhgYmndg4GCPxPPxPGevRKqTIJ2Nh4OkiMWmDAVYsTQ+Ta7Sq+rPevXyXGdzr30/qZBnyOalCszoMxlyldQ==}
-
-  '@oslojs/jwt@0.2.0':
-    resolution: {integrity: sha512-bLE7BtHrURedCn4Mco3ma9L4Y1GR2SMBuIvjWr7rmQ4/W/4Jy70TIAgZ+0nIlk0xHz1vNP8x8DCns45Sb2XRbg==}
-    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   '@oxc-project/types@0.161.0':
     resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
@@ -1097,8 +1065,20 @@ packages:
     peerDependencies:
       react-router: 8.5.4
 
+  '@remix-run/headers@1.1.2':
+    resolution: {integrity: sha512-ZBRBUQ0n7aXW+wP0ZQQwxUPBCRnrtYsNXWXC4kmrSnVfFYOZ9mjODR8ZR7vaMmtcUf1ub6inZhMUlh3Xbz/pLA==}
+
+  '@remix-run/html-template@1.0.0':
+    resolution: {integrity: sha512-XX2VgVMf4d8Mk3bvcDkHqHQEfXLjny8SE5QApXaTbc7F2BpuQbtTVji2d8Aqlo7U4V5ZGOPZqdbGhwjI2Iknqw==}
+
+  '@remix-run/mime@1.0.1':
+    resolution: {integrity: sha512-TbE0l+/zBdh1hgwO02M+nF2NfwyQYH6nVNeqW0z8QAnPhbpvqCkEtpMqUtdLWgAE2nKrwgOsNLiptEU0W6fNFg==}
+
   '@remix-run/node-fetch-server@0.14.1':
     resolution: {integrity: sha512-pKenF5ysIN5lDCnCyvoUxDhKP0tfnGagvGbZh01xxHG6DJXSIXWVC9NpLSDGjxcxd1CKdCOKuZFleXBF3pChIg==}
+
+  '@remix-run/response@1.0.4':
+    resolution: {integrity: sha512-0m/600Sper0m7iuVamL/uoIWA8av4J56Ynb77h2PlieNbX+8hoN+H+A4qKiVVo3COvBcTEkfJc41BTkhutoMhw==}
 
   '@remix-run/route-pattern@0.22.1':
     resolution: {integrity: sha512-czdGJWh09Lapvcqt7Vb09KlrU2PhRJ8xQaI+AItTuD9aDJ5MAgxnS38lnys6Ll+6RJEqPiaUqTwIQhVLwFvv+w==}
@@ -1206,6 +1186,54 @@ packages:
 
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
+
+  '@sdxc/crypto@2026.12.14':
+    resolution: {integrity: sha512-EEh8S1dJebRmijDVghqrxr9q42+uoc8zCGLU04ZopiktdCo7ZWyyoBRoRfsKkz1/EHnOm2P9phIM6DjPC0rNCQ==}
+    hasBin: true
+    peerDependencies:
+      '@remix-run/data-schema': ^1.0.2
+      '@sdxc/cli': 2026.12.8
+    peerDependenciesMeta:
+      '@remix-run/data-schema':
+        optional: true
+      '@sdxc/cli':
+        optional: true
+
+  '@sdxc/duration@2026.10.13':
+    resolution: {integrity: sha512-6lUx80cyCDtUKWyLMciJYDldgxUcBDreHwQ2yqgpNPNnZ5wzda8r5AhRJAHySQCEjARqtG/6q/9YAVjtrAO6+A==}
+
+  '@sdxc/iife@2026.10.23':
+    resolution: {integrity: sha512-dwV2/mHYgSnFf7yDWXpyfYnskLI8IofVYc3xTglQzzxcbOytYBiajTwN1QTUnF4ROGdrZS4Ke8pZJsGFgoxSfg==}
+
+  '@sdxc/jwt@2026.12.9':
+    resolution: {integrity: sha512-r9cjv/3XIZaGHpkAv0Vhod8Gcz5PPLgfFeqT0yjzQJr11a4VXSGdpJGtgLixZTNv65FJgLexdmeFzrRl0GJlQQ==}
+    hasBin: true
+    peerDependencies:
+      '@remix-run/data-schema': ^1.0.2
+      '@sdxc/cli': 2026.12.8
+    peerDependenciesMeta:
+      '@remix-run/data-schema':
+        optional: true
+      '@sdxc/cli':
+        optional: true
+
+  '@sdxc/result@2026.10.13':
+    resolution: {integrity: sha512-aX/mBXFIYiSCeFedO5aymHRRg4ivP21+qUs6eXH4JH0QjiOwTowl2Mi6NgN+nhbCd+0i6xO0qN45+7Hq69JfTA==}
+
+  '@sdxc/types@2026.10.13':
+    resolution: {integrity: sha512-sYYHJLV1KItcqGPXi0qqilAz5vnLHgcBYwzDd6fqcCPss+sWr6CDNdps7z+Urtk/fRYMskIKpbzXCsGIMQhCAA==}
+
+  '@sdxc/uuid@2026.12.9':
+    resolution: {integrity: sha512-QxYWNaIBSgm3dTkaQYepjCMWeOo3Cpca4SEOipMOOk89wSlGkQ/pdrcjd8ZmInQcYxuJCyZyA9m16leYjg8low==}
+    hasBin: true
+    peerDependencies:
+      '@remix-run/data-schema': ^1.0.2
+      '@sdxc/cli': 2026.12.8
+    peerDependenciesMeta:
+      '@remix-run/data-schema':
+        optional: true
+      '@sdxc/cli':
+        optional: true
 
   '@socket.io/component-emitter@3.1.2':
     resolution: {integrity: sha512-9BCxFwvbGg/RsZK9tjXd8s4UcwR0MWeFQ1XEKIQVVvAGJyINdrqKMcTRyLoK8Rse1GjzLV9cwjWV1olXRWEXVA==}
@@ -1416,10 +1444,6 @@ packages:
   ansi-styles@4.3.0:
     resolution: {integrity: sha512-zbB9rCJAT1rbjiVDb2hqKFHNYLxgtk8NURxZ3IZwD3F6NtxbXZQCnnSi1Lkx+IDohdPlFp222wVALIheZJQSEg==}
     engines: {node: '>=8'}
-
-  arctic@3.7.0:
-    resolution: {integrity: sha512-ZMQ+f6VazDgUJOd+qNV+H7GohNSYal1mVjm5kEaZfE2Ifb7Ss70w+Q7xpJC87qZDkMZIXYf0pTIYZA0OPasSbw==}
-    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   argparse@2.0.1:
     resolution: {integrity: sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q==}
@@ -2917,20 +2941,14 @@ packages:
     resolution: {integrity: sha512-9u/XQ1pvrQtYyMpZe7DXKv2p5CNvyVwzUB6uhLAnQwHMSgKMBR62lc7AHljaeteeHXn11XTAaLLUVZYVZyuRBQ==}
     engines: {node: '>= 20.19.0'}
 
-  remix-auth-oauth2@3.4.1:
-    resolution: {integrity: sha512-ZhGon1czdIsOw1/O9EcTCzapZB6FpT3u9vtXSVeEMwGNs+iWljRsibnUC1RtwJbzzCdLBSwIXTNTbiRmLZ4cZw==}
-    engines: {node: ^20.0.0 || >=20.0.0}
-    peerDependencies:
-      remix-auth: ^4.0.0
-
-  remix-auth-totp@4.0.1:
-    resolution: {integrity: sha512-zmN8KPxpewd26d8i8QWlR07eoxd6zQ6IdT3ewkrRD+fVYdscVcJHpyjJB7DFAcmZQT2UP9/adSCyxqYT/z+dHA==}
+  remix-auth-totp@5.0.0:
+    resolution: {integrity: sha512-7QbgwJPgYW48u0Ezi6tazNh5iSsZBHZcEdSOjOr2DRexkTf80CNcUxVALC/yIWjzb8LczyKS3JF4fMlw+kPB0A==}
     engines: {node: '>=20'}
     peerDependencies:
       remix-auth: ^4.1.0 || ^5.0.0
 
-  remix-auth@4.2.0:
-    resolution: {integrity: sha512-3LSfWEvSgG2CgbG/p4ge5hbV8tTXWNnnYIGbTr9oSSiHz9dD7wh6S0MEyo3pwh7MlKezB2WIlevGeyqUZykk7g==}
+  remix-auth@5.2.0:
+    resolution: {integrity: sha512-sJesVdb0Eouvx3tuwBkm8V4dg6Usu0eBtEbhWj4xWk4Nscv/BFkqajePdaufQGxfpCOeIbJxm/y3MN4+Hlbc8w==}
     engines: {node: '>=20.0.0'}
 
   require-directory@2.1.1:
@@ -3476,8 +3494,6 @@ snapshots:
 
   '@drizzle-team/brocli@0.10.2': {}
 
-  '@edgefirst-dev/data@0.0.4': {}
-
   '@epic-web/totp@4.0.1':
     dependencies:
       base32-decode: 1.0.0
@@ -3806,30 +3822,9 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@mjackson/headers@0.10.0': {}
-
   '@mjackson/headers@0.11.1': {}
 
   '@one-ini/wasm@0.2.1': {}
-
-  '@oslojs/asn1@1.0.0':
-    dependencies:
-      '@oslojs/binary': 1.0.0
-
-  '@oslojs/binary@1.0.0': {}
-
-  '@oslojs/crypto@1.0.1':
-    dependencies:
-      '@oslojs/asn1': 1.0.0
-      '@oslojs/binary': 1.0.0
-
-  '@oslojs/encoding@0.4.1': {}
-
-  '@oslojs/encoding@1.1.0': {}
-
-  '@oslojs/jwt@0.2.0':
-    dependencies:
-      '@oslojs/encoding': 0.4.1
 
   '@oxc-project/types@0.161.0': {}
 
@@ -3897,7 +3892,19 @@ snapshots:
       - supports-color
       - typescript
 
+  '@remix-run/headers@1.1.2': {}
+
+  '@remix-run/html-template@1.0.0': {}
+
+  '@remix-run/mime@1.0.1': {}
+
   '@remix-run/node-fetch-server@0.14.1': {}
+
+  '@remix-run/response@1.0.4':
+    dependencies:
+      '@remix-run/headers': 1.1.2
+      '@remix-run/html-template': 1.0.0
+      '@remix-run/mime': 1.0.1
 
   '@remix-run/route-pattern@0.22.1': {}
 
@@ -3952,6 +3959,34 @@ snapshots:
     optional: true
 
   '@rolldown/pluginutils@1.0.1': {}
+
+  '@sdxc/crypto@2026.12.14':
+    dependencies:
+      '@sdxc/iife': 2026.10.23
+      '@sdxc/result': 2026.10.13
+
+  '@sdxc/duration@2026.10.13':
+    dependencies:
+      '@sdxc/result': 2026.10.13
+
+  '@sdxc/iife@2026.10.23': {}
+
+  '@sdxc/jwt@2026.12.9':
+    dependencies:
+      '@sdxc/duration': 2026.10.13
+      '@sdxc/result': 2026.10.13
+      '@sdxc/uuid': 2026.12.9
+      jose: 6.2.19
+
+  '@sdxc/result@2026.10.13':
+    dependencies:
+      '@sdxc/types': 2026.10.13
+
+  '@sdxc/types@2026.10.13': {}
+
+  '@sdxc/uuid@2026.12.9':
+    dependencies:
+      '@sdxc/result': 2026.10.13
 
   '@socket.io/component-emitter@3.1.2': {}
 
@@ -4093,12 +4128,6 @@ snapshots:
   ansi-styles@4.3.0:
     dependencies:
       color-convert: 2.0.1
-
-  arctic@3.7.0:
-    dependencies:
-      '@oslojs/crypto': 1.0.1
-      '@oslojs/encoding': 1.1.0
-      '@oslojs/jwt': 0.2.0
 
   argparse@2.0.1: {}
 
@@ -5872,22 +5901,26 @@ snapshots:
 
   readdirp@5.0.0: {}
 
-  remix-auth-oauth2@3.4.1(remix-auth@4.2.0):
-    dependencies:
-      '@edgefirst-dev/data': 0.0.4
-      '@mjackson/headers': 0.10.0
-      arctic: 3.7.0
-      remix-auth: 4.2.0
-
-  remix-auth-totp@4.0.1(remix-auth@4.2.0):
+  remix-auth-totp@5.0.0(remix-auth@5.2.0):
     dependencies:
       '@epic-web/totp': 4.0.1
       '@mjackson/headers': 0.11.1
       base32-encode: 2.0.0
       jose: 6.2.19
-      remix-auth: 4.2.0
+      remix-auth: 5.2.0
 
-  remix-auth@4.2.0: {}
+  remix-auth@5.2.0:
+    dependencies:
+      '@remix-run/headers': 1.1.2
+      '@remix-run/response': 1.0.4
+      '@sdxc/crypto': 2026.12.14
+      '@sdxc/iife': 2026.10.23
+      '@sdxc/jwt': 2026.12.9
+      jose: 6.2.19
+      type-fest: 5.10.0
+    transitivePeerDependencies:
+      - '@remix-run/data-schema'
+      - '@sdxc/cli'
 
   require-directory@2.1.1: {}
 
