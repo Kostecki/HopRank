@@ -9,8 +9,7 @@ import type { Transaction } from "../../config.server";
 import { sessionBars, sessionState, sessions } from "../../schema.server";
 
 export type Result =
-	| { ok: true }
-	| { ok: false; status: 400 | 403 | 404 | 409; message: string };
+	{ ok: true } | { ok: false; status: 400 | 403 | 404 | 409; message: string };
 
 export const MAX_BAR_NAME_LENGTH = 100;
 
