@@ -24,7 +24,7 @@
 		"@mjackson/headers": "0.11.1",
 		"@react-router/node": "8.5.4",
 		"@react-router/serve": "8.5.4",
-		"@tabler/icons-react": "3.58.0",
+		"@tabler/icons-react": "3.59.0",
 		"animate.css": "4.1.1",
 		"better-sqlite3": "13.2.0",
 		"cheerio": "1.2.0",
@@ -54,14 +54,14 @@
 		"@types/better-sqlite3": "9.6.0",
 		"@types/mjml": "5.4.2",
 		"@types/node": "26.6.12",
-		"@types/react": "19.3.3",
+		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
 		"drizzle-kit": "0.31.11",
 		"postcss": "8.5.35",
 		"postcss-preset-mantine": "1.18.0",
 		"postcss-simple-vars": "7.0.1",
 		"typescript": "7.0.2",
-		"vite": "8.4.2",
+		"vite": "8.4.3",
 		"vitest": "5.1.2"
 	}
 }
