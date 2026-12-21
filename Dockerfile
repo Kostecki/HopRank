@@ -7,7 +7,7 @@
 # platform-independent JS, and better-sqlite3 (the only native dependency)
 # ships prebuilds for every platform and picks one at runtime. Only the
 # runtime stage is built per target platform, so arm64 needs no emulation.
-FROM --platform=$BUILDPLATFORM node:26.15.0-alpine AS base
+FROM --platform=$BUILDPLATFORM node:26.15.1-alpine AS base
 WORKDIR /hop-rank
 COPY package.json ./
 RUN npm install -g "pnpm@$(node -p "require('./package.json').packageManager.split('@')[1]")"
@@ -39,7 +39,7 @@ COPY pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN --mount=type=cache,target=/pnpm-store \
 	pnpm install --frozen-lockfile --prod --store-dir /pnpm-store
 
-FROM node:26.15.0-alpine AS runner
+FROM node:26.15.1-alpine AS runner
 RUN apk add --no-cache tini
 
 WORKDIR /hop-rank
